@@ -1,0 +1,559 @@
+<!DOCTYPE html><html lang="id" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rakha Pratama — Portofolio Karir Analisis Data &amp; Machine Learning</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="7b947666406f67a6===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FCF1D0',
+        'on-primary': '#201B07',
+        'primary-muted': '#D0C6A7',
+        'secondary': '#0D1C42',
+        'on-secondary': '#EEF0FF',
+        'tertiary': '#22396F',
+        'on-tertiary': '#EEF0FF',
+        'background': '#010736',
+        'on-background': '#F0EFFF',
+        'surface': '#0D1C42',
+        'on-surface': '#F0EFFF',
+        'surface-container': '#152E63',
+        'on-surface-variant': '#BCC3F9',
+        'outline': '#22396F',
+        'outline-variant': '#2E457B',
+        'error': '#FF897D',
+        'on-error': '#410002',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Spline Sans Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Header / Navigasi Responsif -->
+    <header class="sticky top-0 z-40 bg-background border-b border-outline">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16 md:h-20 gap-4">
+          <a href="#profil" class="flex items-center gap-3 group focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary rounded-sm">
+            
+            <div class="flex flex-col">
+              <span class="font-headline text-title-md text-primary leading-none" data-design-text-token="title-md">Happy Ending Forever</span>
+              
+            </div>
+          </a>
+
+          <!-- Navigasi Desktop & Tablet -->
+          <nav aria-label="Navigasi utama" class="hidden md:flex items-center gap-8">
+            <a href="#profil" class="font-body text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Profil</a>
+            <a href="#keahlian" class="font-body text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Keahlian</a>
+            <a href="#contact" class="font-body text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Kontak</a>
+          </nav>
+
+          <div class="flex items-center gap-3">
+            <!-- COMPONENT: button-primary -->
+            <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-md bg-primary text-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-muted focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+              <span data-design-text-token="label-lg">Hubungi Saya</span>
+            </a>
+
+            <!-- COMPONENT: button-icon (Mobile Menu Toggle) -->
+            <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-md bg-secondary text-primary border border-outline transition-colors duration-state-change ease-state-change hover:bg-tertiary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+              <span id="mobile-menu-icon" class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Drawer Navigasi Mobile -->
+        <nav id="mobile-menu" aria-label="Navigasi seluler" class="hidden md:hidden pb-5 pt-2 border-t border-outline">
+          <div class="flex flex-col gap-2">
+            <a href="#profil" class="mobile-nav-link px-3 py-2.5 rounded-md font-body text-body-md text-on-surface hover:bg-tertiary hover:text-primary transition-colors duration-state-change ease-state-change" data-design-text-token="body-md">Profil</a>
+            <a href="#keahlian" class="mobile-nav-link px-3 py-2.5 rounded-md font-body text-body-md text-on-surface hover:bg-tertiary hover:text-primary transition-colors duration-state-change ease-state-change" data-design-text-token="body-md">Keahlian</a>
+            <a href="#contact" class="mobile-nav-link px-3 py-2.5 rounded-md font-body text-body-md text-on-surface hover:bg-tertiary hover:text-primary transition-colors duration-state-change ease-state-change" data-design-text-token="body-md">Contact</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Sesi 1: Profil -->
+      <section id="profil" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16 lg:py-20">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+          <!-- Kolom Teks Profil -->
+          <div class="lg:col-span-7 flex flex-col items-start gap-6">
+            <!-- COMPONENT: chip-with-icon -->
+            
+
+            <div class="flex flex-col gap-4">
+              <!-- COMPONENT: typography-display -->
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-primary text-balance">Mengubah Data Kompleks Menjadi Keputusan &amp; Model Cerdas</h1>
+
+              <!-- COMPONENT: typography-body -->
+              <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface max-w-prose text-pretty">Saya Happy Ending Forever, saya mahasiswa UIN Raden Mas Said Surakarta jurusan Sains Data dengan fokus pada pemodelan prediktif, analitik produk, serta penerapan pipeline ML yang andal di skala produksi.</p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-4">
+              <!-- COMPONENT: button-with-icon -->
+              <a href="#contact" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-md bg-primary text-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-muted focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">mail</span>
+                <span data-design-text-token="label-lg">Hubungi Saya</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="#keahlian" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-md bg-secondary text-on-secondary border border-outline font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-tertiary hover:border-primary/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                <span data-design-text-token="label-lg">Lihat Keahlian</span>
+              </a>
+            </div>
+
+            <!-- Ringkasan Metrik Karir -->
+            <div class="w-full pt-6 border-t border-outline grid grid-cols-1 sm:grid-cols-3 gap-6">
+              <div class="flex flex-col gap-1">
+                
+                
+              </div>
+              
+              
+            </div>
+          </div>
+
+          <!-- Kolom Kartu Foto Profil -->
+          <div class="lg:col-span-5">
+            <aside class="p-4 sm:p-5 rounded-xl bg-surface border border-outline flex flex-col gap-4">
+              <div class="overflow-hidden rounded-lg border border-outline bg-background">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBEYQSPXP51l9QviBy-gH9flIQgTGz8OwJP_upoRqd00XDrN1gYdMiMo7GZwKvptVoWWuYazgGyD_HIS7bas-cRoxLyT33oXtCUY8R3KzBADAmWz9fNYA4MeypbeD4Qmgh3mtY7JKJhWg8lUWqrzI8zTdw9T1MrtJ29LyLbPJE7ILSOh6CN9Rd6S3gDUIUNcZbpTqTuxUOdys6T9Hgmw52QfH-qIY1MfCw5yXJA5DVvFRTnKTNOrRu3lJ4" alt="Potret profesional Rakha Pratama, Spesialis Analisis Data dan Machine Learning" class="w-full aspect-square object-cover" data-stitch-original-src="090cf34d020f0420===../../images/profile_portrait.jpg">
+              </div>
+              <div class="flex items-start justify-between gap-4 pt-1">
+                <div class="flex flex-col gap-1">
+                  <h2 class="font-headline text-title-lg text-primary" data-design-text-token="title-lg">Happy Ending Forever</h2>
+                  <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Data &amp; AI Enthusiast</p>
+                </div>
+                
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sesi 2: Keahlian (Analisis Data & Machine Learning) -->
+      <section id="keahlian" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16 border-t border-outline">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div class="flex flex-col gap-3 max-w-2xl">
+            
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-primary text-balance" data-design-text-token="headline-lg">Keahlian Berdasarkan Bidang</h2>
+            <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+              Kombinasi ketajaman analitik bisnis dan rekayasa algoritma untuk menghasilkan solusi berbasis data dari tahap eksplorasi hingga deployment.
+            </p>
+          </div>
+
+          <!-- Filter Bidang Interaktif -->
+          <div class="flex flex-wrap items-center gap-2 shrink-0" role="group" aria-label="Filter bidang keahlian">
+            <!-- COMPONENT: chip-filter-selected -->
+            <button type="button" data-filter="all" data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" aria-pressed="true" class="skill-filter-btn inline-flex items-center px-4 py-2 rounded-full bg-primary text-on-primary border border-primary font-label text-label-md transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+              <span data-design-text-token="label-md">Semua Bidang</span>
+            </button>
+            <button type="button" data-filter="data-analysis" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="skill-filter-btn inline-flex items-center px-4 py-2 rounded-full bg-surface text-on-surface border border-outline font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-tertiary hover:border-primary/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+              <span data-design-text-token="label-md">Analisis Data</span>
+            </button>
+            <button type="button" data-filter="machine-learning" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="skill-filter-btn inline-flex items-center px-4 py-2 rounded-full bg-surface text-on-surface border border-outline font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-tertiary hover:border-primary/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+              <span data-design-text-token="label-md">Machine Learning</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Grid Dua Bidang Keahlian -->
+        <div id="skills-grid" class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
+
+          <!-- Bidang 1: Analisis Data -->
+          <div data-domain="data-analysis" class="skill-domain-panel flex flex-col gap-6 p-6 sm:p-8 rounded-xl bg-surface border border-outline">
+            <div class="flex items-start justify-between gap-4 pb-5 border-b border-outline">
+              <div class="flex items-center gap-3.5">
+                <span class="inline-flex items-center justify-center w-11 h-11 rounded-md bg-surface-container border border-outline text-primary shrink-0">
+                  <span class="material-symbols-outlined text-[22px]" aria-hidden="true">query_stats</span>
+                </span>
+                <div class="flex flex-col gap-1">
+                  <h3 class="font-headline text-headline-md text-primary" data-design-text-token="headline-md">Analisis Data</h3>
+                  <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Eksplorasi, pelaporan KPI, dan eksperimen produk</p>
+                </div>
+              </div>
+              <span class="font-label text-label-md text-primary tabular-nums" data-design-text-token="label-md">01</span>
+            </div>
+
+            <div class="flex flex-col gap-4 flex-1">
+              <!-- COMPONENT: card-elevated -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col gap-2 p-5 rounded-lg bg-background border border-outline transition-colors duration-state-change ease-state-change hover:border-primary/40 hover:bg-surface-container">
+                <header class="flex items-center justify-between gap-2">
+                  <h4 class="font-headline text-title-md text-primary" data-design-text-token="title-md">Exploratory Data Analysis &amp; SQL</h4>
+                  <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Data Prep</span>
+                </header>
+                <p class="font-body text-body-sm text-on-surface text-pretty" data-design-text-token="body-sm">
+                  Pembersihan dataset jutaan baris, penulisan kueri BigQuery yang efisien, serta deteksi anomali dan segmentasi kohort pengguna.
+                </p>
+              </article>
+
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col gap-2 p-5 rounded-lg bg-background border border-outline transition-colors duration-state-change ease-state-change hover:border-primary/40 hover:bg-surface-container">
+                <header class="flex items-center justify-between gap-2">
+                  <h4 class="font-headline text-title-md text-primary" data-design-text-token="title-md">Visualisasi &amp; Dasbor BI</h4>
+                  <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Reporting</span>
+                </header>
+                <p class="font-body text-body-sm text-on-surface text-pretty" data-design-text-token="body-sm">
+                  Perancangan dasbor eksekutif otomatis menggunakan Tableau, Power BI, dan Looker Studio untuk memantau metrik pertumbuhan harian.
+                </p>
+              </article>
+
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col gap-2 p-5 rounded-lg bg-background border border-outline transition-colors duration-state-change ease-state-change hover:border-primary/40 hover:bg-surface-container">
+                <header class="flex items-center justify-between gap-2">
+                  <h4 class="font-headline text-title-md text-primary" data-design-text-token="title-md">Statistik Inferensial &amp; A/B Testing</h4>
+                  <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Experiment</span>
+                </header>
+                <p class="font-body text-body-sm text-on-surface text-pretty" data-design-text-token="body-sm">
+                  Validasi hipotesis fitur baru melalui uji signifikansi, perhitungan ukuran sampel, dan evaluasi dampak konversi bisnis.
+                </p>
+              </article>
+            </div>
+
+            <div class="pt-4 border-t border-outline flex flex-wrap gap-2">
+              <span class="inline-flex items-center px-3 py-1 rounded-full bg-surface-container text-primary border border-outline font-label text-label-sm" data-design-text-token="label-sm">Python</span>
+              <span class="inline-flex items-center px-3 py-1 rounded-full bg-surface-container text-primary border border-outline font-label text-label-sm" data-design-text-token="label-sm">SQL</span>
+              <span class="inline-flex items-center px-3 py-1 rounded-full bg-surface-container text-primary border border-outline font-label text-label-sm" data-design-text-token="label-sm">Pandas</span>
+              
+              <span class="inline-flex items-center px-3 py-1 rounded-full bg-surface-container text-primary border border-outline font-label text-label-sm" data-design-text-token="label-sm">Looker Studio</span>
+            </div>
+          </div>
+
+          <!-- Bidang 2: Machine Learning -->
+          <div data-domain="machine-learning" class="skill-domain-panel flex flex-col gap-6 p-6 sm:p-8 rounded-xl bg-surface border border-outline">
+            <div class="flex items-start justify-between gap-4 pb-5 border-b border-outline">
+              <div class="flex items-center gap-3.5">
+                <span class="inline-flex items-center justify-center w-11 h-11 rounded-md bg-surface-container border border-outline text-primary shrink-0">
+                  <span class="material-symbols-outlined text-[22px]" aria-hidden="true">neurology</span>
+                </span>
+                <div class="flex flex-col gap-1">
+                  <h3 class="font-headline text-headline-md text-primary" data-design-text-token="headline-md">Machine Learning</h3>
+                  <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Pemodelan prediktif, NLP, dan MLOps produksi</p>
+                </div>
+              </div>
+              <span class="font-label text-label-md text-primary tabular-nums" data-design-text-token="label-md">02</span>
+            </div>
+
+            <div class="flex flex-col gap-4 flex-1">
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col gap-2 p-5 rounded-lg bg-background border border-outline transition-colors duration-state-change ease-state-change hover:border-primary/40 hover:bg-surface-container">
+                <header class="flex items-center justify-between gap-2">
+                  <h4 class="font-headline text-title-md text-primary" data-design-text-token="title-md">Pemodelan Prediktif &amp; Klasifikasi</h4>
+                  <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Tabular ML</span>
+                </header>
+                <p class="font-body text-body-sm text-on-surface text-pretty" data-design-text-token="body-sm">
+                  Pengembangan model prediksi churn, credit scoring, dan peramalan permintaan menggunakan Scikit-learn, XGBoost, dan LightGBM.
+                </p>
+              </article>
+
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col gap-2 p-5 rounded-lg bg-background border border-outline transition-colors duration-state-change ease-state-change hover:border-primary/40 hover:bg-surface-container">
+                <header class="flex items-center justify-between gap-2">
+                  <h4 class="font-headline text-title-md text-primary" data-design-text-token="title-md">Deep Learning &amp; NLP</h4>
+                  <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Neural Nets</span>
+                </header>
+                <p class="font-body text-body-sm text-on-surface text-pretty" data-design-text-token="body-sm">
+                  Klasifikasi teks ulasan pelanggan berbahasa Indonesia, analisis sentimen, dan ekstraksi informasi dengan PyTorch serta Transformers.
+                </p>
+              </article>
+
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col gap-2 p-5 rounded-lg bg-background border border-outline transition-colors duration-state-change ease-state-change hover:border-primary/40 hover:bg-surface-container">
+                <header class="flex items-center justify-between gap-2">
+                  <h4 class="font-headline text-title-md text-primary text-balance" data-design-text-token="title-md">MLOps &amp; Deployment API</h4>
+                  <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Production</span>
+                </header>
+                <p class="font-body text-body-sm text-on-surface text-pretty" data-design-text-token="body-sm">
+                  Penyajian model inferensi latensi rendah lewat FastAPI dan Docker, pelacakan eksperimen MLflow, serta pemantauan data drift.
+                </p>
+              </article>
+            </div>
+
+            <div class="pt-4 border-t border-outline flex flex-wrap gap-2">
+              <span class="inline-flex items-center px-3 py-1 rounded-full bg-surface-container text-primary border border-outline font-label text-label-sm" data-design-text-token="label-sm">Scikit-learn</span>
+              
+              <span class="inline-flex items-center px-3 py-1 rounded-full bg-surface-container text-primary border border-outline font-label text-label-sm" data-design-text-token="label-sm">PyTorch</span>
+              <span class="inline-flex items-center px-3 py-1 rounded-full bg-surface-container text-primary border border-outline font-label text-label-sm" data-design-text-token="label-sm">FastAPI</span>
+              
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Sesi 3: Contact -->
+      <section id="contact" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16 lg:py-20 border-t border-outline">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+
+          <!-- Informasi & Kanal Kontak Langsung -->
+          <div class="lg:col-span-5 flex flex-col gap-6">
+            <div class="flex flex-col gap-3">
+              
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-primary text-balance" data-design-text-token="headline-lg">Mari Terhubung &amp; Berkolaborasi</h2>
+              <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+                Punya kebutuhan analisis data, proyek machine learning, atau peluang karir? Kirimkan pesan melalui formulir atau hubungi langsung lewat kanal berikut.
+              </p>
+            </div>
+
+            <div class="flex flex-col gap-3">
+              <!-- COMPONENT: card-interactive -->
+              <a href="mailto:rakha.pratama@datastudio.id" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex items-center justify-between gap-4 p-4 sm:p-5 rounded-lg bg-surface border border-outline transition-colors duration-state-change ease-state-change hover:bg-tertiary hover:border-primary/50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                <div class="flex items-center gap-3.5">
+                  <span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-background border border-outline text-primary shrink-0">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">mail</span>
+                  </span>
+                  <div class="flex flex-col">
+                    <h3 class="font-headline text-title-md text-primary" data-design-text-token="title-md">Email</h3>
+                    <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">happyforever1608@gmail.com</p>
+                  </div>
+                </div>
+                <span class="material-symbols-outlined text-primary text-[20px]" aria-hidden="true">arrow_outward</span>
+              </a>
+
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex items-center justify-between gap-4 p-4 sm:p-5 rounded-lg bg-surface border border-outline transition-colors duration-state-change ease-state-change hover:bg-tertiary hover:border-primary/50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                <div class="flex items-center gap-3.5">
+                  <span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-background border border-outline text-primary shrink-0">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">work</span>
+                  </span>
+                  <div class="flex flex-col">
+                    <h3 class="font-headline text-title-md text-primary" data-design-text-token="title-md">LinkedIn</h3>
+                    <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">linkedin.com/in/happy-ending-forever</p>
+                  </div>
+                </div>
+                <span class="material-symbols-outlined text-primary text-[20px]" aria-hidden="true">arrow_outward</span>
+              </a>
+
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex items-center justify-between gap-4 p-4 sm:p-5 rounded-lg bg-surface border border-outline transition-colors duration-state-change ease-state-change hover:bg-tertiary hover:border-primary/50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                <div class="flex items-center gap-3.5">
+                  <span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-background border border-outline text-primary shrink-0">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">code</span>
+                  </span>
+                  <div class="flex flex-col">
+                    <h3 class="font-headline text-title-md text-primary" data-design-text-token="title-md">GitHub</h3>
+                    <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">github.com/happy-ending-forever</p>
+                  </div>
+                </div>
+                <span class="material-symbols-outlined text-primary text-[20px]" aria-hidden="true">arrow_outward</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Formulir Contact -->
+          <div class="lg:col-span-7">
+            <form id="contact-form" class="p-6 sm:p-8 rounded-xl bg-surface border border-outline flex flex-col gap-5">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <!-- COMPONENT: input-field-text -->
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-2 w-full">
+                  <span class="font-label text-label-md text-primary" data-design-text-token="label-md">Nama Lengkap</span>
+                  <input id="contact-name" type="text" required placeholder="Masukkan nama Anda" class="w-full px-4 py-3 rounded-md bg-background text-on-surface placeholder-on-surface-variant/60 border border-outline font-body text-body-md transition-colors duration-state-change ease-state-change focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+                </label>
+
+                <!-- COMPONENT: input-field-icon -->
+                <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-2 w-full">
+                  <span class="font-label text-label-md text-primary" data-design-text-token="label-md">Alamat Email</span>
+                  <div class="relative flex items-center">
+                    <span class="material-symbols-outlined text-on-surface-variant text-[20px] absolute left-3.5 pointer-events-none" aria-hidden="true">alternate_email</span>
+                    <input id="contact-email" type="email" required placeholder="nama@perusahaan.co.id" inputmode="email" class="w-full pl-11 pr-4 py-3 rounded-md bg-background text-on-surface placeholder-on-surface-variant/60 border border-outline font-body text-body-md transition-colors duration-state-change ease-state-change focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+                  </div>
+                </label>
+              </div>
+
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-2 w-full">
+                <span class="font-label text-label-md text-primary" data-design-text-token="label-md">Topik Diskusi</span>
+                <input id="contact-subject" type="text" required placeholder="Contoh: Kolaborasi Proyek Machine Learning / Rekrutmen" class="w-full px-4 py-3 rounded-md bg-background text-on-surface placeholder-on-surface-variant/60 border border-outline font-body text-body-md transition-colors duration-state-change ease-state-change focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+              </label>
+
+              <label class="flex flex-col gap-2 w-full">
+                <span class="font-label text-label-md text-primary" data-design-text-token="label-md">Pesan</span>
+                <textarea id="contact-message" rows="4" required placeholder="Ceritakan singkat kebutuhan data, tujuan proyek, atau jadwal diskusi yang Anda inginkan..." class="w-full px-4 py-3 rounded-md bg-background text-on-surface placeholder-on-surface-variant/60 border border-outline font-body text-body-md transition-colors duration-state-change ease-state-change focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none resize-y"></textarea>
+              </label>
+
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2">
+                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Biasanya membalas dalam 1×24 jam kerja.</span>
+                <!-- COMPONENT: button-with-icon -->
+                <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="submit" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-md bg-primary text-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-muted focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">send</span>
+                  <span data-design-text-token="label-lg">Kirim Pesan</span>
+                </button>
+              </div>
+
+              <!-- Status Konfirmasi Pengiriman -->
+              <div id="contact-feedback" hidden role="status" class="p-4 rounded-md bg-surface-container border border-primary/40 flex items-center gap-3">
+                <span class="material-symbols-outlined text-primary text-[20px] shrink-0" aria-hidden="true">check_circle</span>
+                <p class="font-body text-body-sm text-on-surface" data-design-text-token="body-sm">
+                  Terima kasih! Pesan Anda telah dicatat. Saya akan segera menghubungi kembali melalui email.
+                </p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-outline bg-background">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+          © 2026 Happy Ending Forever — Portofolio Karir</p>
+        <div class="flex items-center gap-6">
+          <a href="#profil" class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change ease-state-change" data-design-text-token="body-sm">Profil</a>
+          <a href="#keahlian" class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change ease-state-change" data-design-text-token="body-sm">Keahlian</a>
+          <a href="#contact" class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change ease-state-change" data-design-text-token="body-sm">Kontak</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      // Mobile menu toggle
+      const toggleBtn = document.getElementById('mobile-menu-toggle');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const menuIcon = document.getElementById('mobile-menu-icon');
+
+      if (toggleBtn && mobileMenu && menuIcon) {
+        toggleBtn.addEventListener('click', function () {
+          const isHidden = mobileMenu.classList.contains('hidden');
+          mobileMenu.classList.toggle('hidden');
+          toggleBtn.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+          menuIcon.textContent = isHidden ? 'close' : 'menu';
+        });
+
+        mobileMenu.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+          link.addEventListener('click', function () {
+            mobileMenu.classList.add('hidden');
+            toggleBtn.setAttribute('aria-expanded', 'false');
+            menuIcon.textContent = 'menu';
+          });
+        });
+      }
+
+      // Skill domain filter
+      const filterButtons = document.querySelectorAll('.skill-filter-btn');
+      const domainPanels = document.querySelectorAll('.skill-domain-panel');
+      const skillsGrid = document.getElementById('skills-grid');
+
+      filterButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const selected = btn.getAttribute('data-filter');
+
+          filterButtons.forEach(function (other) {
+            const isActive = other === btn;
+            other.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+            if (isActive) {
+              other.classList.remove('bg-surface', 'text-on-surface', 'border-outline', 'hover:bg-tertiary');
+              other.classList.add('bg-primary', 'text-on-primary', 'border-primary');
+            } else {
+              other.classList.remove('bg-primary', 'text-on-primary', 'border-primary');
+              other.classList.add('bg-surface', 'text-on-surface', 'border-outline', 'hover:bg-tertiary');
+            }
+          });
+
+          domainPanels.forEach(function (panel) {
+            const domain = panel.getAttribute('data-domain');
+            if (selected === 'all' || selected === domain) {
+              panel.hidden = false;
+            } else {
+              panel.hidden = true;
+            }
+          });
+
+          if (skillsGrid) {
+            if (selected === 'all') {
+              skillsGrid.classList.remove('lg:grid-cols-1');
+              skillsGrid.classList.add('lg:grid-cols-2');
+            } else {
+              skillsGrid.classList.remove('lg:grid-cols-2');
+              skillsGrid.classList.add('lg:grid-cols-1');
+            }
+          }
+        });
+      });
+
+      // Contact form submission feedback
+      const contactForm = document.getElementById('contact-form');
+      const feedback = document.getElementById('contact-feedback');
+      if (contactForm && feedback) {
+        contactForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          feedback.hidden = false;
+          contactForm.reset();
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
